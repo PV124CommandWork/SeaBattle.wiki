@@ -45,12 +45,14 @@ Click **Add your review**.
 Firstly you should pull this branch to your local repository and run project. To copy name of branch click button with 2 rectangles.
 
 
-Commands to copy and run project:
+Commands to copy and run project in command line or git bush:
 
 * `git checkout main`
 * `git pull`
 * `git checkout -b branch_name`
 * `run project`
+
+But you can work with git repository in VC (menu item git)
 
 **Comment**:
 
