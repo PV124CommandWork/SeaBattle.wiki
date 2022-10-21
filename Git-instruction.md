@@ -52,7 +52,7 @@ Commands to copy and run project in command line or git bush:
 * `git checkout -b branch_name`
 * `run project`
 
-But you can work with git repository in VC (menu item git)
+But you can work with git repository in VC (menu item Git)
 
 **Comment**:
 
