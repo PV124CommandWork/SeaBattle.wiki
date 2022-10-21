@@ -11,7 +11,7 @@ When card is closed as a result it should have (one of this variants):
 * short conclusion at the comments for this task.
 _You mustn't close empty card._
 
-### Desk
+### Desk (Trello)
 1. When you choose task, add yourself at **Assignees**
 1. When you start working with task, it must be in the column **InProgress**.
 1. When you done task, it must be in the column Review in **Progress**
@@ -49,7 +49,7 @@ Commands to copy and run project:
 
 * `git checkout main`
 * `git pull`
-* `git checkout branch_name`
+* `git checkout -b branch_name`
 * `run project`
 
 **Comment**:
