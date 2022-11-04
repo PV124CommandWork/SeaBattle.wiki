@@ -10,7 +10,8 @@
 
 ### senivan
 1.    DAL
-2.    Settings
+2.    RegEmail
+3.    Settings
 
 ### Dudawe
 1.    UC_LoginPage
