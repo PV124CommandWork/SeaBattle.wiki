@@ -1,28 +1,23 @@
 # Sea Batle Project
-by Clash of Clans Team
+### by Clash of Clans Team
 
 ## Contributors:
 * {Toha229} (PM)
-    <details>
-    Comunication between server and client
-    UC_FillBattlefield
-    UC_Battlefield
-    Marging
-    </details>
-* senivan
-    <details>
-    DAL
-    Settings
-    </details>
-* Dudawe
-    <details>
-    UC_LoginPage
-    UC_Rewards
-    </details>
-* Maxkovs
-    <details>
-    Ships
-    UC_RegisterPage
-    UC_AcceptBattle
-    UC_WaitAccept
-    </details>
+1.    Comunication between server and client
+2.    UC_FillBattlefield
+3.    UC_Battlefield
+4.    Marging
+
+### senivan
+1.    DAL
+2.    Settings
+
+### Dudawe
+1.    UC_LoginPage
+2.    UC_Rewards
+
+### Maxkovs
+1.    Ships
+2.    UC_RegisterPage
+3.    UC_AcceptBattle
+4.    UC_WaitAccept
