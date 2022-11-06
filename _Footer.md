@@ -22,3 +22,6 @@
 2.    UC_RegisterPage
 3.    UC_AcceptBattle
 4.    UC_WaitAccept
+
+### Dmytro
+1. UC_FriendList
