@@ -13,6 +13,8 @@
 1.    DAL
 2.    RegEmail
 3.    Settings
+4.    Friend Management
+5.    Battle Management
 <p>Desc: Пропонував цікаві рішення проблем</p>
 
 ### Dudawe 15%
